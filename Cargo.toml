@@ -1,0 +1,15 @@
+[package]
+name = "AOC-2026"
+version = "0.1.0"
+edition = "2024"
+
+# Disable automatic discovery of src/main.rs or src/bin/ if not needed
+autobins = false
+
+[[bin]]
+name = "day1"
+path = "day1.rs"
+
+[[bin]]
+name = "day2"
+path = "day2.rs"
